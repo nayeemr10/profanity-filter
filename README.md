@@ -1,4 +1,10 @@
-# Welcome to your Expo app 👋
+# Profanity Filter Mobile App
+
+This project demonstrates a profanity filter feature implemented using React Native (Expo) and the @2toad/profanity library.
+
+## Features
+- Detects inappropriate language in user input
+- Provides feedback before submission
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
